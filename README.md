@@ -76,6 +76,8 @@ The database consists of nine tables.
 
 The following ER diagram illustrates the database structure and relationships between all nine tables.
 
+## 🗺️ Entity Relationship Diagram
+
 ![Bike Store ER Diagram](images/bike-store-ER.png)
 
 ### Database Relationships
