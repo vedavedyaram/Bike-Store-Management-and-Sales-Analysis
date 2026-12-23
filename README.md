@@ -78,8 +78,7 @@ The following ER diagram illustrates the database structure and relationships be
 
 ## 🗺️ Entity Relationship Diagram
 
-![Bike Store ER Diagram](images/bike-store-ER.png)
-
+![Bike Store ER Diagram](bike-store-ER.png)
 ### Database Relationships
 
 - Brands → Products
